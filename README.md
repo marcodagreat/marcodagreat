@@ -94,7 +94,7 @@ The lab focused on detecting reconnaissance activity and a simulated RDP brute-f
 
  ---
 
- ### <a href= "https://github.com/marcodagreat/Migration-VirtualBox-to-Proxmox-SOC-Homelab">Migration-VirtualBox-to-Proxmox-SOC-Homelab</a>
+ ### <a href= "https://github.com/marcodagreat/Migration-VirtualBox-to-Proxmox-SOC-Homelab-">Migration-VirtualBox-to-Proxmox-SOC-Homelab</a>
 
 Migrated my cybersecurity homelab from two VirtualBox hosts to one Proxmox VE server. Documented VM imports, networking fixes, lessons learned, and how I verified Windows and Linux telemetry in Splunk after the move
 
