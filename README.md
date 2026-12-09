@@ -93,7 +93,13 @@ Built a SOC-style cybersecurity lab utilizing Active Directory, Sysmon, Splunk E
 The lab focused on detecting reconnaissance activity and a simulated RDP brute-force attack against a domain-joined Windows 11 endpoint. Splunk Enterprise was used to centralize Windows Security and Sysmon telemetry, correlate attacker behavior, identify affected systems and accounts, map activity to MITRE ATT&CK, support analyst triage, and validate the effectiveness of Active Directory and Group Policy remediation controls.
 
  ---
- 
+
+ ### <a href= "https://github.com/marcodagreat/Migration-VirtualBox-to-Proxmox-SOC-Homelab">Migration-VirtualBox-to-Proxmox-SOC-Homelab</a>
+
+Migrated my cybersecurity homelab from two VirtualBox hosts to one Proxmox VE server. Documented VM imports, networking fixes, lessons learned, and how I verified Windows and Linux telemetry in Splunk after the move
+
+---
+
 ## Skills Demonstrated
 
 - Network segmentation
